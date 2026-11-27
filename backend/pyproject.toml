@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "webchrpp"
+version = "0.1.0"
+description = "A webapp for chrpp"
+requires-python = ">=3.14"
+dependencies = [
+  "fastapi>=0.110",
+  "uvicorn[standard]>=0.29",
+  "sqlmodel>=0.0.22",
+  "pydantic-settings>=2.2",
+  "python-dotenv>=1.0",
+  "chrpypy",
+  "seemlesspy",
+]
+
+[project.optional-dependencies]
+dev = ["httpx>=0.27"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["app*"]
+
+[tool.uv.sources]
+chrpypy = { git = "https://github.com/owrel/chrpypy" }
+seemlesspy = { git = "https://github.com/owrel/seemlesspy", subdirectory = "seemlesspy" }

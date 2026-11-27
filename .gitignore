@@ -1,0 +1,118 @@
+# ---------------------------------------------------------------------------
+# Python (backend)
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Packaging / build artifacts
+build/
+dist/
+wheels/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Virtual environments & tooling caches
+.venv/
+venv/
+env/
+ENV/
+.uv/
+.tox/
+.nox/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.pytype/
+
+# Test / coverage output
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Compiled extensions & local data
+*.so
+*.pyd
+pickles/
+
+# ---------------------------------------------------------------------------
+# Node / Vue (frontend)
+# ---------------------------------------------------------------------------
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Package manager caches / build info
+.pnpm-store/
+.yarn/cache
+.yarn/unplugged
+.yarn/install-state.gz
+npm-shrinkwrap.json.bak
+.eslintcache
+.stylelintcache
+
+# Test / coverage output
+coverage/
+.nyc_output/
+
+# Vite / VuePress / Nuxt generated output
+.vite/
+.vitepress/cache/
+.output/
+.nuxt/
+caches/
+
+# ---------------------------------------------------------------------------
+# Environment & secrets
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+secrets/
+
+# ---------------------------------------------------------------------------
+# Editors & IDEs
+# ---------------------------------------------------------------------------
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json.example
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+
+# ---------------------------------------------------------------------------
+# OS files
+# ---------------------------------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ---------------------------------------------------------------------------
+# Docker / local runtime
+# ---------------------------------------------------------------------------
+docker-compose.override.yml
+*.pid
+*.pid.lock

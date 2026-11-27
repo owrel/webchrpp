@@ -1,0 +1,28 @@
+services:
+    backend:
+        build:
+            context: .
+        command: sh /app/backend/scripts/dev.sh
+        environment:
+            # Inside the container uvicorn must listen on all interfaces so the
+            # frontend container and the host port mapping can reach it.
+            HOST: 0.0.0.0
+        volumes:
+            - ./backend:/app/backend
+            - ./frontend:/app/frontend
+        ports:
+            # Only expose on the host loopback by default. Set BIND_ADDR=0.0.0.0
+            # to publish on all interfaces.
+            - "${BIND_ADDR:-127.0.0.1}:8000:8000"
+
+    frontend:
+        image: node:20-alpine
+        command: sh /app/frontend/scripts/dev.sh
+        volumes:
+            - ./frontend:/app/frontend
+        environment:
+            VITE_BACKEND_URL: http://backend:8000
+        ports:
+            - "${BIND_ADDR:-127.0.0.1}:5173:5173"
+        depends_on:
+            - backend

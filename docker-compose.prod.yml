@@ -1,0 +1,13 @@
+services:
+    backend:
+        build:
+            context: .
+        restart: always
+        environment:
+            # Inside the container uvicorn must listen on all interfaces so the
+            # host port mapping can reach it.
+            HOST: 0.0.0.0
+        ports:
+            # Production listens on all interfaces by default. Set
+            # BIND_ADDR=127.0.0.1 to restrict it to the host loopback.
+            - "${BIND_ADDR:-0.0.0.0}:8000:8000"

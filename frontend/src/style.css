@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    color-scheme: light;
+}
+
+.btn {
+    border-radius: 0.25rem;
+    border: 1px solid rgb(212 212 216);
+    background: rgb(255 255 255);
+    padding: 0.25rem 0.75rem;
+    font-size: 0.875rem;
+    color: rgb(24 24 27);
+}
+
+.btn:hover:not(:disabled) {
+    background: rgb(244 244 245);
+}
+
+.btn:disabled {
+    opacity: 0.4;
+}
+
+.field {
+    border-radius: 0.25rem;
+    border: 1px solid rgb(212 212 216);
+    background: rgb(255 255 255);
+    padding: 0.25rem 0.5rem;
+    font-size: 0.875rem;
+    color: rgb(24 24 27);
+}
+
+.program-source {
+    background: rgb(255 255 255);
+    color: rgb(24 24 27);
+    color-scheme: light;
+}
+
+.code {
+    font-family: ui-monospace, monospace;
+    font-size: 0.75rem;
+    color: rgb(63 63 70);
+}
+
+.splitpanes__splitter {
+    background: rgb(228 228 231);
+    flex-shrink: 0;
+}
+
+.splitpanes--vertical > .splitpanes__splitter {
+    width: 5px;
+    cursor: col-resize;
+}
+
+.splitpanes--horizontal > .splitpanes__splitter {
+    height: 5px;
+    cursor: row-resize;
+}
+
+.splitpanes__splitter:hover,
+.splitpanes__splitter:focus-visible {
+    background: rgb(212 212 216);
+}
